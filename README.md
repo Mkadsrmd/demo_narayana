@@ -8,9 +8,9 @@ Works offline and syncs to Supabase when online.
 
 | Module | What it does |
 | --- | --- |
-| **Home** | Today's figures, today's gold 22K / silver rate (owner updates), rate history, Day book, one-click full backup |
+| **Home** | Today's figures, Orders (convert to bill) and held bills, Pending balances with promised dates and reminders, gold 22K / silver rate, Day book, full backup |
 | **Sales** | POS billing with GST and A4 tax invoice, estimates, orders, sales register, client accounts, repairs, Day-End closing |
-| **Customers** | Visits, follow-ups, campaigns, places, customer reports |
+| **Customers** | Visits, follow-ups, campaigns, places, customer reports, import phone contacts (.vcf) |
 | **Reports** | Sales, collections, outstanding, old gold, GST and more — each with View, Print A4 and Excel |
 | **Settings** | Shop name, address, phone, GSTIN, billing options, full backup and restore |
 
@@ -21,7 +21,7 @@ index.html, sales.html, crm.html, reports.html   one page per module (same templ
 js/            app scripts
 css/           styles
 sw.js, manifest.json, *.png                                   offline cache and phone install
-supabase/      SQL to run in the Supabase SQL Editor (01 → 06) and SETUP_GUIDE.md
+supabase/      SQL to run in the Supabase SQL Editor (01 → 07) and SETUP_GUIDE.md
 desktop/       Windows installer and pendrive build (Electron)
 docs/          older notes
 ```
@@ -39,7 +39,7 @@ Then open the address it prints. Without Supabase keys the app runs on this devi
 ## Connect Supabase
 
 1. Create a Supabase project.
-2. In the SQL Editor run, in order: `01_schema.sql`, `02_security_rls.sql`, `03_functions.sql`, `05_places.sql`, `06_rates.sql`.
+2. In the SQL Editor run, in order: `01_schema.sql`, `02_security_rls.sql`, `03_functions.sql`, `05_places.sql`, `06_rates.sql`, `07_followups.sql`.
 3. Create the login users (Authentication → Users), then edit and run `04_add_shop_and_user.sql`.
 4. Put the **Project URL** and **publishable (anon) key** in `js/supabase-config.js`.
 
