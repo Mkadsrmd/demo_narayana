@@ -1,0 +1,36 @@
+/* Day rates (js/rates.js): home card, history, POS quick buttons */
+.rt-card,.rt-hist{margin-bottom:16px}
+.rt-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.rt-head .bl-card-title{margin:0}
+.rt-sub{margin:4px 0 0;font-size:12px;color:#64748b}
+.rt-warn{color:#be123c;font-weight:600}
+.rt-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.rt-tile{border:1px solid #e2e8f0;border-left:4px solid #f59e0b;border-radius:10px;padding:12px 14px;background:#fff}
+.rt-tile.silver{border-left-color:#94a3b8}
+.rt-tile span{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:#64748b}
+.rt-tile strong{display:block;font-size:24px;font-weight:700;color:#0f172a;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.rt-up{color:#be123c;font-size:12px;font-weight:600}
+.rt-down{color:#059669;font-size:12px;font-weight:600}
+.rt-same{color:#64748b;font-size:12px}
+.rt-btns{display:flex;gap:8px;flex-wrap:wrap}
+.rt-chart{width:100%;height:auto;max-height:170px;margin-bottom:10px}
+.rt-table-wrap{overflow-x:auto;max-height:340px;overflow-y:auto;border:1px solid #e2e8f0;border-radius:10px}
+.rt-table{width:100%;border-collapse:collapse;font-size:13px}
+.rt-table th{position:sticky;top:0;background:#f8fafc;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#64748b;padding:8px 10px;text-align:left;border-bottom:1px solid #e2e8f0}
+.rt-table td{padding:8px 10px;border-bottom:1px solid #f1f5f9}
+.rt-table .r{text-align:right;font-variant-numeric:tabular-nums}
+.rt-empty{text-align:center;color:#64748b;padding:18px!important}
+.rt-form{display:grid;gap:14px;padding:16px 0 4px}
+.rt-form label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;color:#475569}
+.rt-form input{height:42px;font-size:18px;padding:0 12px;border:1px solid #cbd5e1;border-radius:8px}
+.rt-modal{width:min(440px,96vw)}
+.rt-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.rt-chip{border:1px solid #fcd34d;background:#fffbeb;color:#92400e;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;cursor:pointer}
+.rt-chip:hover{background:#fef3c7}
+@media (max-width:760px){
+  .rt-table thead{display:none}
+  .rt-table,.rt-table tbody{display:block}
+  .rt-table tr{display:block;border-bottom:1px solid #e2e8f0;padding:6px 10px}
+  .rt-table td{display:flex;justify-content:space-between;border:none;padding:4px 0}
+  .rt-table td::before{content:attr(data-label);font-size:11px;font-weight:600;text-transform:uppercase;color:#64748b}
+}

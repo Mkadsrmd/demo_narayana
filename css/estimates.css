@@ -1,0 +1,34 @@
+/* Estimates in POS and the Estimates list (js/estimates.js) */
+.est-bar{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.est-seg{display:inline-flex;gap:4px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;padding:3px}
+.est-seg button{border:0;background:transparent;color:#475569;font-weight:600;font-size:13px;padding:7px 14px;border-radius:8px;cursor:pointer}
+.est-seg button[aria-pressed="true"]{background:#1e293b;color:#fff}
+.est-seg[hidden],.est-wt-only[hidden],.est-fx-only[hidden]{display:none!important}
+.est-no{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:#475569}
+.est-no-in{display:flex;align-items:center;border:1px solid #cbd5e1;border-radius:8px;overflow:hidden;background:#fff}
+.est-no-in span{padding:0 8px;color:#64748b;font-weight:600;background:#f8fafc;align-self:stretch;display:flex;align-items:center;border-right:1px solid #e2e8f0}
+.est-no-in input{border:0;height:36px;width:90px;padding:0 8px;font-size:14px}
+.est-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 14px;margin-bottom:14px}
+.est-tools input{flex:1;min-width:200px;height:36px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px}
+.est-chips{display:flex;gap:6px;flex-wrap:wrap}
+.est-chip{border:1px solid #cbd5e1;background:#fff;border-radius:999px;padding:4px 12px;font-size:12px;cursor:pointer;color:#334155}
+.est-chip.on{background:#1e293b;border-color:#1e293b;color:#fff;font-weight:600}
+.est-tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:600}
+.est-tag.grey{background:#f1f5f9;color:#475569}.est-tag.amber{background:#fffbeb;color:#92400e}
+.est-tag.green{background:#ecfdf5;color:#047857}.est-tag.red{background:#fff1f2;color:#be123c}
+.est-acts{white-space:nowrap}
+.est-acts .bl-btn-sm{margin:2px 0 2px 4px}
+.est-acts .est-main{background:#f59e0b;border-color:#f59e0b;color:#1e293b;font-weight:600}
+.est-acts .est-cancel{color:#be123c}
+@media (max-width:760px){.est-acts{white-space:normal}.est-tools input{min-width:0;width:100%}}
+/* stone (gold only) and old-gold net weight */
+.est-stone-ck{display:flex;align-items:flex-end}
+.est-stone-ck span{display:flex;align-items:center;gap:6px;font-weight:600;padding:9px 0}
+.est-stone-ck input{width:auto;margin:0}
+.est-stone-net{display:block;color:#0f766e;font-size:11.5px;font-weight:600;margin-top:3px}
+.bl-stone-note{display:block;color:#64748b;font-size:11.5px;margin-top:2px}
+.bl-og-net{background:#f8fafc;color:#334155}
+.bl-hm-row{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-top:12px;padding-top:12px;border-top:1px dashed #e2e8f0}
+.bl-hm-row label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:13px;max-width:220px}
+.bl-hm-help{color:#64748b;font-size:12px;padding-bottom:9px}
+.est-book{border-color:#d97706;color:#92400e;font-weight:700}

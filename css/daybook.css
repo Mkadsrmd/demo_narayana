@@ -1,0 +1,43 @@
+/* Day book (js/daybook.js) and full backup (js/full-backup.js) */
+.db-controls{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end;padding:14px 16px;margin-bottom:14px}
+.db-nav,.db-quick{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+.db-controls label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:#64748b}
+.db-controls input,.db-controls select{height:36px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;font-size:13px;text-transform:none;letter-spacing:0;color:#0f172a;background:#fff}
+.db-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:12px}
+.db-tile{background:#fff;border:1px solid #e2e8f0;border-left:4px solid #64748b;border-radius:12px;padding:12px 16px}
+.db-tile.in{border-left-color:#059669}.db-tile.out{border-left-color:#be123c}.db-tile.bal{border-left-color:#f59e0b}
+.db-tile span{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:#64748b}
+.db-tile strong{display:block;font-size:22px;font-weight:700;color:#0f172a;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.db-tile.in strong{color:#059669}.db-tile.out strong{color:#be123c}
+.db-tile small{font-size:12px;color:#64748b}
+.db-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.db-chip{background:#f1f5f9;border-radius:999px;padding:4px 12px;font-size:12px;color:#334155}
+.db-table-wrap{padding:0;overflow-x:auto;margin-bottom:14px}
+.db-sub{margin:0;padding:12px 14px 4px;font-size:14px}
+.db-table{width:100%;border-collapse:collapse;font-size:13px}
+.db-table th{background:#1e293b;color:#fff;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;padding:9px 10px;text-align:left;white-space:nowrap}
+.db-table td{padding:9px 10px;border-bottom:1px solid #f1f5f9;vertical-align:top}
+.db-table .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.db-part{min-width:260px}
+.db-cr{color:#059669;font-weight:600}.db-dr{color:#be123c;font-weight:600}
+.db-open td{background:#fffbeb;font-weight:600}
+.db-tot td{font-weight:700;background:#f1f5f9;border-top:1.5px solid #1e293b}
+.db-empty{text-align:center;color:#64748b;padding:24px!important}
+.db-mod{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;background:#f1f5f9;color:#334155}
+.db-sales{background:#ecfdf5;color:#047857}.db-expenses{background:#fffbeb;color:#92400e}
+.db-note{font-size:12px;color:#64748b;margin:4px 0 0}
+.fb-modal{width:min(560px,96vw)}
+.fb-meta{margin:12px 0;font-size:13px;color:#334155}
+.fb-counts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px;max-height:260px;overflow:auto}
+.fb-counts div{display:flex;justify-content:space-between;border:1px solid #e2e8f0;border-radius:8px;padding:6px 10px;font-size:13px}
+.fb-rules{margin:12px 0 0;padding-left:18px;font-size:13px;color:#475569;line-height:1.6}
+.fb-warn{color:#be123c}
+@media (max-width:760px){
+  .db-table thead{display:none}
+  .db-table,.db-table tbody{display:block}
+  .db-table tr{display:block;border-bottom:1px solid #e2e8f0;padding:6px 12px}
+  .db-table td{display:flex;justify-content:space-between;gap:10px;border:none;padding:4px 0;text-align:right}
+  .db-table td::before{content:attr(data-label);font-size:11px;font-weight:600;text-transform:uppercase;color:#64748b;text-align:left}
+  .db-part{min-width:0}
+}
+.fb-danger{color:#be123c!important;border-color:#fecdd3!important}
