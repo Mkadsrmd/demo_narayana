@@ -1,0 +1,37 @@
+THANGAMOS — THERMAL PRINTER (TVS 3-inch) SETUP
+==============================================
+
+In the app: Settings → Thermal printer → "Thermal print settings".
+Choose what to print, see the live preview on the right, press "Test print".
+These choices are saved on each computer or phone separately.
+
+A) WIRED (USB) ON THE SHOP PC — recommended for the counter
+  1. Install the TVS printer driver from TVS's website and plug in the USB cable.
+  2. Windows Settings → Printers → TVS printer → Printing preferences:
+     paper 80 mm (or 72 mm x Receipt), no margins.
+  3. In ThangamOS thermal settings: How to print = "USB / Windows printer".
+  4. Test print. In the print window the first time: choose the TVS printer,
+     Margins = None, Headers and footers = off. The browser remembers it.
+
+B) BLUETOOTH ON THE SHOP PC
+  1. Windows Settings → Bluetooth → Add device → pair the TVS printer
+     (PIN is usually 0000 or 1234).
+  2. Install the TVS driver and select the Bluetooth (COM) port for it.
+  3. Then the same as A, steps 3–4.
+
+C) BLUETOOTH FROM AN ANDROID PHONE / TABLET (RawBT)
+  1. Install "RawBT" from Play Store.
+  2. Pair the TVS printer in Android Bluetooth settings.
+  3. Open RawBT → Settings → Connection: Bluetooth → choose the TVS printer.
+     Paper width 80 mm (48 characters).
+  4. In ThangamOS (opened in Chrome on the phone): Thermal print settings →
+     How to print = "RawBT app – Android Bluetooth" → Test print.
+     Each print opens RawBT and prints straight away.
+  Note: the ₹ sign prints as "Rs." on RawBT. iPhone is not supported.
+
+WHERE TO PRINT FROM
+  - Order slip: after "Save order" (asks, prints, or not — your choice),
+    Home → View order → Print slip, Sales → Orders & Advance → Print slip.
+  - Balance statement: Home → Pending → "Slip", or Client Accounts →
+    customer → PRINT BALANCE.
+  - Payment receipt: after taking a balance payment in Client Accounts.
